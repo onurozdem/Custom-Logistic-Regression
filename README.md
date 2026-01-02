@@ -1,3 +1,5 @@
+# Custom Logistic Regression
+
 ## Gereklilikler
 Bu proje Python 3.12.12 ile geliştirilmiştir.
 kütüphane kurulumları projenin ana dizininde yer alan requirements.txt ile "pip install -r requirements.txt" komutuyla sağlanmaktadır.
@@ -12,20 +14,24 @@ Sınıflar geliştirilirken hem ard arda kullanmaya yönelik fonksiyonlar deği�
 Projenin ayarları çalıştırmadan önce project_config.yaml üzerinden değiştirilebilir.
 
 
-#Çalıştırma
+## Çalıştırma
 Kolay çalıştırma için:
-python easy_run.py
+
+```python easy_run.py```
 
 Sıralı çalıştırma için:
+```
     -   Veri Seti Hazırlığı:
         python data_split.py
     -   Eğitim:
         python train.py
     -   Değerlendirme:
         python eval.py
+```
 
 Dosya Yapısı:
-onur_ozdemir_odev_1
+
+```
  |- datasets/
  |- models/
     |- LogisticRegression/
@@ -51,3 +57,4 @@ onur_ozdemir_odev_1
  |- ReadMe.txt
  |- requirements.txt
  |- train.py
+```
