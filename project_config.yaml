@@ -1,0 +1,20 @@
+model:
+  model_name: LogisticRegression
+  learning_rate: 0.01
+  epochs: 25
+  evaluate_metrics:
+                  - accuracy
+                  - precision
+                  - recall
+                  - f1_score
+  metric_threshold: 0.63
+  weights_update_method: SGD
+datasets:
+  full_path:
+  file_name: hw1Data.txt
+  train_rate: 60
+  validation_rate: 20
+  test_rate: 20
+  split_mode: sequential # proje su an sadece sequential olarak adlandırdıgım mode icindir. bu veri setini verilen oranlar dogrultusunda train,validation ve test icin sirayla boler
+project:
+  work_directory:
