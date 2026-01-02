@@ -2,7 +2,7 @@
 
 ## Gereklilikler
 Bu proje Python 3.12.12 ile geliştirilmiştir.
-kütüphane kurulumları projenin ana dizininde yer alan requirements.txt ile "pip install -r requirements.txt" komutuyla sağlanmaktadır.
+kütüphane kurulumları projenin ana dizininde yer alan requirements.txt ile ```pip install -r requirements.txt``` komutuyla sağlanmaktadır.
 
 
 ## Kabuller
